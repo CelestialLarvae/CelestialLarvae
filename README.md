@@ -2,17 +2,21 @@
 
 <img src="celestial-banner.webp" alt="Celestial Larvae — cosmic nebula and code" width="100%" />
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=CC36B5&center=true&vCenter=true&width=750&lines=Engineering+Connectivity.;Enabling+Evolution.;CCNA+Certified+Professional;Networking+%26+Infrastructure;Adapt.+Connect.+Evolve." alt="Animated professional introduction"/>
+
+</div>
+
 `● SYSTEM ONLINE // CELESTIAL LARVAE`
 
 # Engineering Connectivity. Enabling Evolution.
-
-**Networking · Infrastructure · Technical Operations**
 
 ![CCNA](https://img.shields.io/badge/Cisco-CCNA-6945A1?style=for-the-badge&logo=cisco&logoColor=white)
 ![Network+](https://img.shields.io/badge/CompTIA-Network%2B-CC36B5?style=for-the-badge)
 ![A+](https://img.shields.io/badge/CompTIA-A%2B-211B40?style=for-the-badge)
 
-[About](#01--origin-story) · [Impact](#02--operational-telemetry) · [Skills](#03--technical-architecture) · [Roadmap](#04--mission-roadmap)
+[About](#01--origin-story) · [Impact](#02--operational-telemetry) · [Skills](#03--technical-architecture) 
 
 </div>
 
