@@ -43,6 +43,21 @@ I'm interested in network operations, infrastructure support, help desk, technic
 
 ## 03 // Technical Architecture
 
+<p align="center">
+  <a href="https://github.com/CelestialLarvae/Distributed-PRTG-Network-Monitoring">
+    <img src="network-monitoring.svg"
+         width="32%" alt="Network Monitoring"/>
+  </a>
+  <a href="https://github.com/CelestialLarvae/Active-Directory-Lab">
+    <img src="active-directory.svg"
+         width="32%" alt="Active Directory"/>
+  </a>
+  <a href="https://github.com/CelestialLarvae/Secure-Homelab-Infrastructure">
+    <img src="secure-homelab-infrastructure.svg"
+         width="32%" alt="Secure Homelab Infrastructure"/>
+  </a>
+</p>
+
 ### Networking & connectivity
 
 ![Cisco](https://img.shields.io/badge/Cisco_IOS-211B40?style=flat-square&logo=cisco&logoColor=white) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-211B40?style=flat-square) ![Routing](https://img.shields.io/badge/Routing_%26_Switching-211B40?style=flat-square)
