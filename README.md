@@ -22,7 +22,9 @@
 
 ---
 
-## 01 // Origin Story
+<h2>
+  <img src="origin-story.svg" width="100%" alt="Origin Story"/>
+</h2>
 
 I'm a CCNA-certified IT support and networking professional with over 10 years of experience supporting distributed infrastructure, resolving complex technical incidents, and improving support operations.
 
@@ -30,7 +32,9 @@ My work connects hands-on network diagnostics, systems troubleshooting, technica
 
 I'm interested in network operations, infrastructure support, help desk, technical escalations, and technical leadership.
 
-## 02 // Operational Telemetry
+<h2>
+  <img src="operational-telemetry.svg" width="100%" alt="Operational Telemetry"/>
+</h2>
 
 | Metric | Career impact |
 | :--- | :--- |
@@ -41,22 +45,9 @@ I'm interested in network operations, infrastructure support, help desk, technic
 | **~15%** | Increase in team resolution rates |
 | **~100** | Support employees served through technical training and documentation |
 
-## 03 // Technical Architecture
-
-<p align="center">
-  <a href="https://github.com/CelestialLarvae/Distributed-PRTG-Network-Monitoring">
-    <img src="network-monitoring.svg"
-         width="32%" alt="Network Monitoring"/>
-  </a>
-  <a href="https://github.com/CelestialLarvae/Active-Directory-Lab">
-    <img src="active-directory.svg"
-         width="32%" alt="Active Directory"/>
-  </a>
-  <a href="https://github.com/CelestialLarvae/Secure-Homelab-Infrastructure">
-    <img src="secure-homelab-infrastructure.svg"
-         width="32%" alt="Secure Homelab Infrastructure"/>
-  </a>
-</p>
+<h2>
+  <img src="technical-architecture.svg" width="100%" alt="Technical Architecture"/>
+</h2>
 
 ### Networking & connectivity
 
@@ -80,11 +71,43 @@ Incident management · Root cause analysis · Technical documentation · Knowled
 
 My experience includes mentoring technicians, developing technical training programs, and collaborating with technology partners to resolve technical issues and improve support documentation.
 
-## 04 // Expanding Horizons
+<h2>
+  <img src="mission-archives.svg" width="100%" alt="Mission Archives"/>
+</h2>
+
+<p align="center">
+  <a href="https://github.com/CelestialLarvae/Distributed-PRTG-Network-Monitoring">
+    <img src="network-monitoring.svg"
+         width="32%" alt="Network Monitoring"/>
+  </a>
+  <a href="https://github.com/CelestialLarvae/Active-Directory-Lab">
+    <img src="active-directory.svg"
+         width="32%" alt="Active Directory"/>
+  </a>
+  <a href="https://github.com/CelestialLarvae/Secure-Homelab-Infrastructure">
+    <img src="secure-homelab-infrastructure.svg"
+         width="32%" alt="Secure Homelab Infrastructure"/>
+  </a>
+</p>
 
 Continuously expanding my expertise in networking, infrastructure, and emerging technologies, with an interest in automation and reliable distributed systems.
 
-## 05 // Establish Contact
+<h2>
+  <img src="active-expeditions.svg" width="100%" alt="Active Expeditions"/>
+</h2>
+
+Upcoming Homelab excursions into the unknown, uncovering ancient and terrifying knowledge.
+
+| Mission | Planned deliverables |
+| :--- | :--- |
+| **01: Containerization** | Migrate Nginx reverse proxy from VMWare to Docker container |
+| **02: Backend Encryption** | Implement upstream TLS on all Homelab services using Private PKI |
+| **03: SIEM Stack** | Deploy pfBlockerNG with Suricata for Upstream filtering and Network Security |
+| **04: Network Automation Lab** | Diagnostic scripts, connectivity checks and reporting |
+
+<h2>
+  <img src="establish-contact.svg" width="100%" alt="Establish Contact"/>
+</h2>
 
 Explore my [GitHub repositories](https://github.com/CelestialLarvae?tab=repositories).
 
