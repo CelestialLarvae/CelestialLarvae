@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/celestial-banner.webp" alt="Celestial Larvae — cosmic nebula and code" width="100%" />
+<img src="celestial-banner.webp" alt="Celestial Larvae — cosmic nebula and code" width="100%" />
 
 `● SYSTEM ONLINE // CELESTIAL LARVAE`
 
