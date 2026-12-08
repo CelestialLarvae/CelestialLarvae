@@ -65,24 +65,15 @@ Incident management · Root cause analysis · Technical documentation · Knowled
 
 My experience includes mentoring technicians, developing technical training programs, and collaborating with technology partners to resolve technical issues and improve support documentation.
 
-## 04 // Mission Roadmap
-
-Proposed personal portfolio projects to demonstrate my professional competencies through reproducible labs and original documentation.
-
-| Mission | Planned deliverables |
-| :--- | :--- |
-| **01 — Network Engineering Lab** | Cisco topology diagrams, VLANs, routing, verification and troubleshooting |
-| **02 — Infrastructure Lab** | Virtual machines, Linux and Windows administration, SSH and monitoring |
-| **03 — Technical Operations Playbook** | Sample incident runbooks, escalation workflows, RCA and training materials |
-| **04 — Network Automation Lab** | Diagnostic scripts, connectivity checks and reporting |
-
-## 05 // Expanding Horizons
+## 04 // Expanding Horizons
 
 Continuously expanding my expertise in networking, infrastructure, and emerging technologies, with an interest in automation and reliable distributed systems.
 
-## 06 // Establish Contact
+## 05 // Establish Contact
 
 Explore my [GitHub repositories](https://github.com/CelestialLarvae?tab=repositories).
+
+Explore my [LinkedIn](https://linkedin.com/dani-ford).
 
 <!-- Add your LinkedIn or professional contact link here when ready. -->
 
