@@ -63,7 +63,7 @@ Linux · Windows · Virtualization · SSH · IoT · Remote monitoring
 
 ### Tools & platforms
 
-AWS · Cradlepoint NetCloud · Kaseya · Metabase · SQL · Remedy · Termius
+AWS · Cradlepoint NetCloud · VMWare · Kaseya · Metabase · SQL · Zendesk · Termius
 
 ### Technical operations & leadership
 
