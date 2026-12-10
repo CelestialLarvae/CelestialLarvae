@@ -88,6 +88,10 @@ My experience includes mentoring technicians, developing technical training prog
     <img src="secure-homelab-infrastructure.svg"
          width="32%" alt="Secure Homelab Infrastructure"/>
   </a>
+  <a href="https://github.com/CelestialLarvae/Automated-Nginx-Container-Migration">
+    <img src="automated-docker-compose-migration.svg"
+         width="32%" alt="Secure Homelab Infrastructure"/>
+  </a>
 </p>
 
 Continuously expanding my expertise in networking, infrastructure, and emerging technologies, with an interest in automation and reliable distributed systems.
