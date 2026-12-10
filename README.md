@@ -102,12 +102,12 @@ Continuously expanding my expertise in networking, infrastructure, and emerging 
 
 Upcoming Homelab excursions into the unknown, uncovering ancient and terrifying knowledge.
 
-| Mission | Planned deliverables |
-| :--- | :--- |
-| **01: Containerization** | Migrate Nginx reverse proxy from VMWare to Docker container |
-| **02: Backend Encryption** | Implement upstream TLS on all Homelab services using Private PKI |
-| **03: SIEM Stack** | Deploy pfBlockerNG with Suricata for Upstream filtering and Network Security |
-| **04: Network Automation Lab** | Diagnostic scripts, connectivity checks and reporting |
+| Mission | Planned deliverables | Status |
+| :--- | :--- | :--- |
+| **01: Containerization** | Migrate Nginx reverse proxy from VMWare to Docker container | Complete |
+| **02: Backend Encryption** | Implement upstream TLS on all Homelab services using Private PKI | In Progress |
+| **03: SIEM Stack** | Deploy pfBlockerNG with Suricata for Upstream filtering and Network Security | Upcoming |
+| **04: Network Automation Lab** | Diagnostic scripts, connectivity checks and reporting | Upcoming |
 
 <h2>
   <img src="establish-contact.svg" width="100%" alt="Establish Contact"/>
